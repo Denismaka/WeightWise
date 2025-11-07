@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta name="description" content="WeightWise - Calculez votre poids idéal facilement et gratuitement" />
+        <link rel="stylesheet" href="style.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+        <title>WeightWise - Calculateur de Poids Idéal</title>
+    </head>
+    <body>
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-weight"></i>
+            </div>
+            <div class="app-name">
+                <h1 class="brand-name">Weight<span>Wise</span></h1>
+                <p class="tagline">Calculez votre poids idéal</p>
+            </div>
+            <form id="weightForm">
+                <div class="inputs-group">
+                    <label for="sex">Indiquez votre sexe :</label>
+                    <div class="radio-group">
+                        <label class="radio-label">
+                            <input type="radio" name="sex" id="sexH" value="homme" />
+                            <span><i class="fas fa-mars"></i> Homme</span>
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="sex" id="sexF" value="femme" />
+                            <span><i class="fas fa-venus"></i> Femme</span>
+                        </label>
+                    </div>
+                </div>
+                <div class="inputs-group">
+                    <label for="taille">
+                        <i class="fas fa-ruler-vertical"></i> Indiquez votre taille en centimètres :
+                    </label>
+                    <input type="number" id="taille" min="50" max="250" placeholder="Ex: 175" />
+                </div>
+
+                <button type="submit">
+                    <i class="fas fa-calculator"></i> Calculer
+                </button>
+            </form>
+            <div class="resultat">
+                <p class="resultat-text">--</p>
+                <p class="resultat-info">En attente de validation</p>
+            </div>
+        </div>
+
+        <footer class="contact-section">
+            <div class="contact-container">
+                <h2><i class="fas fa-envelope"></i> Contact</h2>
+                <p class="contact-description">Pour toute question, collaboration ou devis :</p>
+                
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <a href="mailto:makadenis370@gmail.com">makadenis370@gmail.com</a>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div class="phone-numbers">
+                            <a href="tel:+243818252385">+243 818 252 385</a>
+                            <span class="separator">/</span>
+                            <a href="tel:+243997435030">+243 997 435 030</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="social-links">
+                    <h3>Réseaux sociaux</h3>
+                    <div class="social-icons">
+                        <a href="https://twitter.com/MakaDenis3" target="_blank" rel="noopener noreferrer" aria-label="Twitter">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/Denismaka" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="https://github.com/Denismaka" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://www.facebook.com/Denismaka" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="app-credit">
+                    <p><strong>WeightWise</strong> - Développé par Denis Maka</p>
+                </div>
+            </div>
+        </footer>
+
+        <script src="app.js"></script>
+    </body>
+</html>
